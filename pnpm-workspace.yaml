@@ -1,0 +1,16 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+allowBuilds:
+  '@parcel/watcher': true
+  esbuild: true
+  nx: true
+  sharp: true
+overrides:
+  # ,
+  #   "resolutions": {
+  #     "sharp": "^0.33.5",
+  #     "sharp-ico": "^0.1.5"
+  #   }
+  sharp: ^0.33.5
+  sharp-ico: ^0.1.5
