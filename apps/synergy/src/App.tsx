@@ -6,6 +6,7 @@ function App() {
   return (
     <>
       <Button onClick={() => alert("hi")} />
+        hi every onoe
     </>
   );
 }
