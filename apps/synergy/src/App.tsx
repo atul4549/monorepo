@@ -6,7 +6,6 @@ function App() {
   return (
     <>
       <Button onClick={() => alert("hi")} />
-      <Button onClick={() => alert(formatCurrency(145))} />
     </>
   );
 }
